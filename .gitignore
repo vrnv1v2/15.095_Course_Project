@@ -17,3 +17,4 @@ outputs/*
 !outputs/refinement2_audit.csv
 !outputs/test_results.csv
 !outputs/final_parameters.csv
+!outputs/gini_trees.csv
