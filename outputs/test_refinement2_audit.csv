@@ -1,0 +1,33 @@
+set,model,group,n,NRB,RB,bal_acc,nrb_missed_pct,rb_cleared_pct,small
+log_k3,OCT,G1,100,90,10,0.689,22.2,60.0,false
+log_k3,OCT,G2,111,50,61,0.712,38.0,80.3,false
+log_k3,OCT-H,G1,100,90,10,0.811,7.8,70.0,false
+log_k3,OCT-H,G2,111,50,61,0.616,62.0,85.2,false
+log_k3,OCT-H (≤2 per split),G1,100,90,10,0.828,4.4,70.0,false
+log_k3,OCT-H (≤2 per split),G2,111,50,61,0.705,36.0,77.0,false
+log_k3,CART,G1,100,90,10,0.817,6.7,70.0,false
+log_k3,CART,G2,111,50,61,0.618,60.0,83.6,false
+log_k3,Logistic,G1,100,90,10,0.8,10.0,70.0,false
+log_k3,Logistic,G2,111,50,61,0.673,54.0,88.5,false
+log_k3,Random forest,G1,100,90,10,0.794,11.1,70.0,false
+log_k3,Random forest,G2,111,50,61,0.678,48.0,83.6,false
+log_k3,XGBoost,G1,100,90,10,0.828,4.4,70.0,false
+log_k3,XGBoost,G2,111,50,61,0.737,28.0,75.4,false
+log_k3,Kernel regression (Nadaraya-Watson),G1,100,90,10,0.761,7.8,60.0,false
+log_k3,Kernel regression (Nadaraya-Watson),G2,111,50,61,0.673,44.0,78.7,false
+all,OCT,G1,100,90,10,0.722,5.6,50.0,false
+all,OCT,G2,111,50,61,0.685,40.0,77.0,false
+all,OCT-H,G1,100,90,10,0.794,1.1,60.0,false
+all,OCT-H,G2,111,50,61,0.722,26.0,70.5,false
+all,OCT-H (≤2 per split),G1,100,90,10,0.75,0.0,50.0,false
+all,OCT-H (≤2 per split),G2,111,50,61,0.651,42.0,72.1,false
+all,CART,G1,100,90,10,0.783,13.3,70.0,false
+all,CART,G2,111,50,61,0.61,60.0,82.0,false
+all,Logistic,G1,100,90,10,0.889,2.2,80.0,false
+all,Logistic,G2,111,50,61,0.742,32.0,80.3,false
+all,Random forest,G1,100,90,10,0.894,1.1,80.0,false
+all,Random forest,G2,111,50,61,0.738,36.0,83.6,false
+all,XGBoost,G1,100,90,10,0.844,1.1,70.0,false
+all,XGBoost,G2,111,50,61,0.734,22.0,68.9,false
+all,Kernel regression (Nadaraya-Watson),G1,100,90,10,0.894,1.1,80.0,false
+all,Kernel regression (Nadaraya-Watson),G2,111,50,61,0.716,42.0,85.2,false

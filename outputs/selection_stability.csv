@@ -1,0 +1,7 @@
+k,selector,mean_jaccard,always_chosen,final_list
+3,regression selector,0.48,SpMax_L,"SpMax_L, LOC, SpPosA_B(p)"
+3,logistic selector,0.68,SpMax_L,"SpMax_L, nHM, nN"
+5,regression selector,0.43,SpMax_L,"SpMax_L, nO, LOC, nN, SM6_B(m)"
+5,logistic selector,0.6,SpMax_L,"SpMax_L, nHM, nO, nN, SM6_B(m)"
+10,regression selector,0.52,"SpMax_L, HyWi_B(m), LOC","SpMax_L, C%, nO, HyWi_B(m), LOC, F03[C-O], nArNO2, SpPosA_B(p), nN, nArCOOR"
+10,logistic selector,0.62,"SpMax_L, nHM, LOC, Psi_i_A, nN","SpMax_L, nHM, NssssC, nO, LOC, nArNO2, Psi_i_A, nN, SM6_B(m), nArCOOR"

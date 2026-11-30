@@ -1,0 +1,8 @@
+set,model,settings,leaves,descriptors_used,max_per_split,cv_auc,cv_auc_sd,time_s
+all,OCT-H (2 per split),"max_depth=3, minbucket=20, cp=0.00219, sparsity=2",6,10,2,0.8448285691706745,0.026639199734113602,986.9790000915527
+reg_k10,OCT-H (2 per split),"max_depth=4, minbucket=20, cp=0.00329, sparsity=2",9,10,2,0.8436935102395628,0.03371972260430822,548.944000005722
+log_k10,OCT-H (2 per split),"max_depth=3, minbucket=20, cp=0.00219, sparsity=2",6,8,2,0.8392655766668925,0.02761899801202337,374.8599998950958
+log_k5,OCT-H (2 per split),"max_depth=3, minbucket=20, cp=0.00603, sparsity=2",3,4,2,0.8380321722098039,0.024329961258860652,347.69000005722046
+log_k3,OCT-H (2 per split),"max_depth=4, minbucket=20, cp=0.00219, sparsity=2",6,3,2,0.825883613877035,0.02810731036745464,299.3580000400543
+reg_k5,OCT-H (2 per split),"max_depth=3, minbucket=10, cp=0.00548, sparsity=2",5,5,2,0.8401767509991194,0.022960530441419984,311.19799995422363
+reg_k3,OCT-H (2 per split),"max_depth=3, minbucket=20, cp=0.00614, sparsity=2",6,3,2,0.8198548313350946,0.03204357125485063,221.50099992752075
