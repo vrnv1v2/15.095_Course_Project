@@ -1,0 +1,4 @@
+set,model,settings,leaves,descriptors_used,max_per_split,cv_auc,cv_auc_sd,time_s
+hlr_k3,Holistic logistic,"k=3, lambda=0.001, rho=0.8, transforms=true",,3,,0.8621154519180834,0.032881984395897776,3674.7458729743958
+hlr_k5,Holistic logistic,"k=5, lambda=0.1, rho=0.8, transforms=false",,5,,0.8935815044367675,0.02054334343436694,3675.8112568855286
+hlr_k10,Holistic logistic,"k=10, lambda=0.001, rho=0.7, transforms=false",,10,,0.9234460023933708,0.015218713677964485,3683.9252638816833
