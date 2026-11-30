@@ -21,13 +21,15 @@ Notebook 03 also fits an additive kernel and kernel logistic regression; their o
 | 1 | `01_folds_and_descriptors.ipynb` | `outputs/folds.csv`, `feature_sets.csv`, `selection_stability.csv`, `descriptor_association.csv`; figures `01_*` |
 | 2 | `02_trees_and_logistic.ipynb` | `cv_`, `oof_`, `test_` files for CART, OCT, OCT-H, Logistic; `depth_*.csv`; trees in `figures/trees/` |
 | 3 | `03_kernels_and_ensembles.ipynb` | `cv_`, `oof_`, `test_` files for Nadaraya–Watson, Random forest, XGBoost (and the two unused kernel models) |
-| 4 | `04_results.ipynb` | every results table and figure below; fits no model except the small tree that explains the groups |
+| 5 | `05_sparse_octh.ipynb` | `cv_`, `oof_`, `test_` files for OCT-H with at most 2 descriptors per split |
+| 6 | `06_holistic_logistic.ipynb` + `hlr.jl` | `cv_`, `oof_`, `test_` files for holistic logistic regression (sets `hlr_k3/5/10`); `hlr_terms.csv`, `hlr_diagnostics.csv`, `feature_sets_hlr.csv` |
+| 7 | `04_results.ipynb` | every results table and figure below; fits no model except the small tree that explains the groups |
 
 - Notebooks 01–03 use the Julia (IAI) kernel and take a long time to run; steps 2 and 3 are independent. Notebook 04 only reads `outputs/` and reruns in a few minutes.
 - Every notebook starts with `include("common.jl")` (shared settings, data loading, metrics, CV loop, output format, plot style). **Change shared settings only there.**
 - Switches for notebook 04 are in its first cell: `MODELS_USED`, `MAIN_SETS`, `AUDIT_SETS`, `RUN_TEST`, `SHOW_ROC`.
 
-**Requirements:** Julia 1.11 with Interpretable AI, packages `CSV`, `DataFrames`, `Plots`. Python with `numpy` and `pandas` for step 0.
+**Requirements:** Julia 1.11 with Interpretable AI, packages `CSV`, `DataFrames`, `Plots`; notebook 06 also needs `JuMP` and `Gurobi` (with a Gurobi licence). Under the IAI system image, `CSV` must be 0.10.x (CSV 1.x needs a newer `Parsers` than the image bundles). Python with `numpy` and `pandas` for step 0.
 
 ## Design
 
@@ -53,6 +55,7 @@ Notebook 03 also fits an additive kernel and kernel logistic regression; their o
 | `test_results.csv` | test AUC, balanced accuracy, NRB caught, RB cleared at the frozen thresholds |
 | `test_refinement2_audit.csv` | errors per group on the test set |
 | `gini_trees.csv` | Part 8: OCT, CART, OCT-H and sparse OCT-H trained with misclassification vs. Gini: CV AUC (+ s.d.), balanced accuracy, test AUC and balanced accuracy, leaves |
+| `hlr_comparison.csv` | Part 9: holistic logistic regression vs. Logistic (both selectors) and the best Gini tree at k = 3, 5, 10: CV AUC (+ s.d.), balanced accuracy, test AUC and balanced accuracy, size |
 
 **Figures (`figures/`)**
 

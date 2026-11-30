@@ -173,7 +173,7 @@ gr()
 default(fontfamily = "sans-serif", titlefontsize = 10, guidefontsize = 9, tickfontsize = 8,
         legendfontsize = 8, gridalpha = 0.15, framestyle = :axes, dpi = 150)
 
-READABLE = ["OCT", "CART", "OCT-H", "Logistic", "Additive kernel"]
+READABLE = ["OCT", "CART", "OCT-H", "Logistic", "Holistic logistic", "Additive kernel"]
 FLEXIBLE = ["Kernel logistic", "Nadaraya-Watson", "Random forest", "XGBoost"]
 GRAY = "#898781"
 POS_COLOR, NEG_COLOR, MID_COLOR = "#d6402a", "#2a78d6", "#f0efec"
@@ -183,6 +183,7 @@ STYLE = Dict(
     "Logistic"        => (color = "#1baf7a", marker = :diamond),
     "OCT-H"           => (color = "#eda100", marker = :utriangle),
     "Additive kernel" => (color = "#e87ba4", marker = :star5),
+    "Holistic logistic" => (color = "#0f7c8c", marker = :hexagon),
     "Kernel logistic" => (color = GRAY, marker = :diamond),
     "Nadaraya-Watson" => (color = GRAY, marker = :utriangle),
     "Random forest"   => (color = GRAY, marker = :circle),
