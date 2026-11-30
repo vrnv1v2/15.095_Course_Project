@@ -52,7 +52,7 @@ Notebook 03 also fits an additive kernel and kernel logistic regression; their o
 | `final_parameters.csv` | frozen settings, final descriptor list and both thresholds per model × set |
 | `test_results.csv` | test AUC, balanced accuracy, NRB caught, RB cleared at the frozen thresholds |
 | `test_refinement2_audit.csv` | errors per group on the test set |
-| `gini_trees.csv` | Part 8: OCT and CART trained with misclassification vs. Gini: CV AUC (+ s.d.), balanced accuracy, test AUC and balanced accuracy, leaves |
+| `gini_trees.csv` | Part 8: OCT, CART, OCT-H and sparse OCT-H trained with misclassification vs. Gini: CV AUC (+ s.d.), balanced accuracy, test AUC and balanced accuracy, leaves |
 
 **Figures (`figures/`)**
 
