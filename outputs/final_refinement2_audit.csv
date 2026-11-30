@@ -1,0 +1,37 @@
+model,group,split,n,NRB,RB,nrb_missed_pct,rb_cleared_pct
+OCT,G1,cv,438,373,65,7.5,58.5
+OCT,G1,test,100,90,10,10.0,70.0
+OCT,G2,cv,406,186,220,34.9,87.3
+OCT,G2,test,111,50,61,42.0,77.0
+OCT-H,G1,cv,438,373,65,2.7,61.5
+OCT-H,G1,test,100,90,10,1.1,60.0
+OCT-H,G2,cv,406,186,220,19.9,82.7
+OCT-H,G2,test,111,50,61,26.0,72.1
+Sparse OCT-H (≤2 per split),G1,cv,438,373,65,5.9,49.2
+Sparse OCT-H (≤2 per split),G1,test,100,90,10,2.2,40.0
+Sparse OCT-H (≤2 per split),G2,cv,406,186,220,31.7,86.8
+Sparse OCT-H (≤2 per split),G2,test,111,50,61,34.0,77.0
+CART,G1,cv,438,373,65,9.1,53.8
+CART,G1,test,100,90,10,0.0,60.0
+CART,G2,cv,406,186,220,33.3,90.0
+CART,G2,test,111,50,61,38.0,72.1
+Logistic regression,G1,cv,438,373,65,4.8,69.2
+Logistic regression,G1,test,100,90,10,2.2,80.0
+Logistic regression,G2,cv,406,186,220,25.3,90.0
+Logistic regression,G2,test,111,50,61,32.0,80.3
+Holistic logistic (k = 10),G1,cv,438,373,65,5.6,70.8
+Holistic logistic (k = 10),G1,test,100,90,10,4.4,70.0
+Holistic logistic (k = 10),G2,cv,406,186,220,26.3,86.8
+Holistic logistic (k = 10),G2,test,111,50,61,32.0,82.0
+Random forest,G1,cv,438,373,65,4.0,67.7
+Random forest,G1,test,100,90,10,1.1,80.0
+Random forest,G2,cv,406,186,220,31.2,93.2
+Random forest,G2,test,111,50,61,36.0,83.6
+XGBoost,G1,cv,438,373,65,2.4,53.8
+XGBoost,G1,test,100,90,10,1.1,70.0
+XGBoost,G2,cv,406,186,220,12.9,84.5
+XGBoost,G2,test,111,50,61,22.0,68.9
+Nadaraya–Watson,G1,cv,438,373,65,5.9,70.8
+Nadaraya–Watson,G1,test,100,90,10,1.1,80.0
+Nadaraya–Watson,G2,cv,406,186,220,34.4,92.3
+Nadaraya–Watson,G2,test,111,50,61,42.0,85.2
