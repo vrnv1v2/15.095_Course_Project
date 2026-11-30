@@ -1,0 +1,7 @@
+OCT-H all       grid 0.883  refit 0.899 ± 0.021  test 0.843  leaves 7 | max_depth=3, minbucket=20, cp=0.0013 | 50.6 min
+OCT-H reg_k10   grid 0.866  refit 0.869 ± 0.029  test 0.815  leaves 4 | max_depth=2, minbucket=20, cp=0.000812 | 27.0 min
+OCT-H log_k10   grid 0.885  refit 0.891 ± 0.028  test 0.883  leaves 8 | max_depth=3, minbucket=20, cp=0.00088 | 58.7 min
+OCT-H log_k5    grid 0.876  refit 0.876 ± 0.03  test 0.848  leaves 8 | max_depth=3, minbucket=20, cp=0.00101 | 6.2 min
+OCT-H log_k3    grid 0.863  refit 0.858 ± 0.042  test 0.844  leaves 8 | max_depth=3, minbucket=20, cp=0.00159 | 3.1 min
+OCT-H reg_k5    grid 0.865  refit 0.869 ± 0.015  test 0.82  leaves 4 | max_depth=2, minbucket=20, cp=0.00267 | 6.0 min
+OCT-H reg_k3    grid 0.856  refit 0.854 ± 0.017  test 0.796  leaves 8 | max_depth=3, minbucket=20, cp=0.00104 | 3.0 min

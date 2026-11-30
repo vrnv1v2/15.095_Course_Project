@@ -1,0 +1,7 @@
+all 41      | max_depth=3, minbucket=20, cp=0.00331, sparsity=2 | leaves 7 | descriptors 11 | 4.1 min
+k=10 reg.   | max_depth=3, minbucket=20, cp=0.00222, sparsity=2 | leaves 8 | descriptors 8 | 3.3 min
+k=10 log.   | max_depth=3, minbucket=20, cp=0.000219, sparsity=2 | leaves 8 | descriptors 8 | 2.7 min
+k=5 log.    | max_depth=4, minbucket=20, cp=0.00138, sparsity=2 | leaves 13 | descriptors 5 | 2.6 min
+k=3 log.    | max_depth=3, minbucket=20, cp=0.00132, sparsity=2 | leaves 7 | descriptors 3 | 2.0 min
+k=5 reg.    | max_depth=4, minbucket=20, cp=0.00102, sparsity=2 | leaves 13 | descriptors 5 | 2.6 min
+k=3 reg.    | max_depth=3, minbucket=20, cp=0.000853, sparsity=2 | leaves 8 | descriptors 3 | 2.0 min

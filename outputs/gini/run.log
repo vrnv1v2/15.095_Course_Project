@@ -1,0 +1,18 @@
+common.jl loaded: 7 feature sets, outputs in 'outputs', figures in 'figures'.
+OCT   reg_k3    grid 0.841  refit 0.843 ± 0.02  test 0.767  leaves 16 | max_depth=4, minbucket=20, cp=9.93e-5 | 7.6 s
+OCT   log_k3    grid 0.86  refit 0.865 ± 0.021  test 0.83  leaves 13 | max_depth=4, minbucket=20, cp=0.000284 | 4.6 s
+OCT   reg_k5    grid 0.862  refit 0.854 ± 0.019  test 0.792  leaves 13 | max_depth=4, minbucket=20, cp=0.00309 | 6.4 s
+OCT   log_k5    grid 0.859  refit 0.871 ± 0.026  test 0.813  leaves 13 | max_depth=4, minbucket=20, cp=0.00304 | 5.7 s
+OCT   reg_k10   grid 0.854  refit 0.864 ± 0.037  test 0.797  leaves 11 | max_depth=4, minbucket=20, cp=0.00449 | 9.6 s
+OCT   log_k10   grid 0.847  refit 0.855 ± 0.037  test 0.842  leaves 14 | max_depth=4, minbucket=20, cp=0.000949 | 8.2 s
+OCT   all       grid 0.862  refit 0.872 ± 0.026  test 0.831  leaves 15 | max_depth=4, minbucket=20, cp=0.00162 | 27.6 s
+Saved outputs for OCT → /private/tmp/claude-501/-Users-seancowan-mit-mlopt-15-095-Course-Project/9e7bf2ac-0c1d-4215-bdb8-ca2e9bfb6990/scratchpad/gini_out/*_oct.csv
+CART  reg_k3    grid 0.846  refit 0.849 ± 0.016  test 0.785  leaves 12 | max_depth=4, minbucket=20, cp=0.00116 | 0.1 s
+CART  log_k3    grid 0.871  refit 0.871 ± 0.018  test 0.838  leaves 13 | max_depth=4, minbucket=10, cp=0.00211 | 0.1 s
+CART  reg_k5    grid 0.862  refit 0.862 ± 0.023  test 0.806  leaves 13 | max_depth=4, minbucket=20, cp=0.00173 | 0.1 s
+CART  log_k5    grid 0.857  refit 0.857 ± 0.022  test 0.808  leaves 13 | max_depth=4, minbucket=20, cp=0.00205 | 0.1 s
+CART  reg_k10   grid 0.843  refit 0.843 ± 0.021  test 0.865  leaves 10 | max_depth=4, minbucket=20, cp=0.0116 | 0.1 s
+CART  log_k10   grid 0.85  refit 0.85 ± 0.019  test 0.829  leaves 11 | max_depth=4, minbucket=20, cp=0.00341 | 0.1 s
+CART  all       grid 0.861  refit 0.861 ± 0.019  test 0.845  leaves 9 | max_depth=4, minbucket=20, cp=0.0057 | 0.2 s
+[ Warning: This copy of Interpretable AI software is for academic purposes only and not for commercial use.
+Saved outputs for CART → /private/tmp/claude-501/-Users-seancowan-mit-mlopt-15-095-Course-Project/9e7bf2ac-0c1d-4215-bdb8-ca2e9bfb6990/scratchpad/gini_out/*_cart.csv

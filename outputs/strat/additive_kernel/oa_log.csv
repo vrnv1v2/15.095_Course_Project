@@ -1,0 +1,136 @@
+fold,set,gamma,lambda,iters,gap,selected
+1,k3,0.3,0.1,50,0.4012543554668084,SpMax_L | nO | SM6_B(m)
+1,k3,0.3,1.0,50,0.24959022081242252,SpMax_L | nO | SM6_B(m)
+1,k3,0.3,10.0,25,1.7338293413407728e-16,SpMax_L | SpPosA_B(p) | nN
+1,k5,0.3,0.1,50,0.29492486172273963,SpMax_L | nHM | SdssC | Psi_i_A | nN
+1,k5,0.3,1.0,50,0.15703753444079555,SpMax_L | nHM | nO | SdssC | nN
+1,k5,0.3,10.0,50,0.0008655911929935961,SpMax_L | nHM | SpPosA_B(p) | SdO | F02[C-N]
+1,k10,0.3,0.1,50,0.182046576422659,SpMax_L | nHM | NssssC | nCb- | SdssC | F03[C-O] | nArNO2 | nCrt | Psi_i_A | nN
+1,k10,0.3,1.0,50,0.07620044650541459,SpMax_L | J_Dz(e) | nHM | NssssC | nCb- | nO | SdssC | nCrt | nN | SM6_B(m)
+1,k10,0.3,10.0,50,0.006587214355183164,SpMax_L | nHM | nO | SdssC | SM6_L | SpPosA_B(p) | SdO | F02[C-N] | nN | SM6_B(m)
+1,k3,1.0,0.1,50,0.5227394840675161,SpMax_L | SpPosA_B(p) | F02[C-N]
+1,k3,1.0,1.0,50,0.301094751020534,SpMax_L | nO | SM6_B(m)
+1,k3,1.0,10.0,50,0.0,SpMax_L | nO | SM6_B(m)
+1,k5,1.0,0.1,50,0.4408527196927251,SpMax_L | SdssC | F03[C-O] | nN | SM6_B(m)
+1,k5,1.0,1.0,50,0.22167791627921224,SpMax_L | nHM | SdssC | Psi_i_A | nN
+1,k5,1.0,10.0,50,0.01287738315976553,SpMax_L | nHM | SpPosA_B(p) | SdO | F02[C-N]
+1,k10,1.0,0.1,50,0.29732448978919196,SpMax_L | J_Dz(e) | nHM | NssssC | nCb- | SdssC | SpPosA_B(p) | nCrt | Psi_i_A | nN
+1,k10,1.0,1.0,50,0.12525218961518114,SpMax_L | J_Dz(e) | nHM | NssssC | SdssC | SpPosA_B(p) | nCrt | C-026 | Psi_i_A | nN
+1,k10,1.0,10.0,50,0.013370777906242724,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SdssC | SpPosA_B(p) | C-026 | F02[C-N] | SM6_B(m)
+1,k3,3.0,0.1,50,0.6210162437492193,SpMax_L | SpPosA_B(p) | F02[C-N]
+1,k3,3.0,1.0,50,0.36185097424701607,SpMax_L | nO | SM6_B(m)
+1,k3,3.0,10.0,50,0.008274195160186753,SpMax_L | nO | SpMax_B(m)
+1,k5,3.0,0.1,50,0.5439480845342807,SpMax_L | nHM | SdssC | Psi_i_A | nN
+1,k5,3.0,1.0,50,0.29530735047613293,SpMax_L | nHM | SdssC | Psi_i_A | nN
+1,k5,3.0,10.0,50,0.03590980306666482,SpMax_L | nHM | SdO | F02[C-N] | SpMax_B(m)
+1,k10,3.0,0.1,50,0.3898796941610642,J_Dz(e) | NssssC | nCb- | nO | SdssC | LOC | SpPosA_B(p) | nCrt | nN | SM6_B(m)
+1,k10,3.0,1.0,50,0.17465912101274972,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SpPosA_B(p) | C-026 | Psi_i_A | nN | SM6_B(m)
+1,k10,3.0,10.0,50,0.026783202767389873,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SdssC | SpPosA_B(p) | C-026 | F02[C-N] | SM6_B(m)
+2,k3,0.3,0.1,50,0.3768660132655457,SpMax_L | nO | F02[C-N]
+2,k3,0.3,1.0,50,0.19421095079202189,SpMax_L | nO | nN
+2,k3,0.3,10.0,16,0.0,SpMax_L | SpPosA_B(p) | nN
+2,k5,0.3,0.1,50,0.30196778246988404,SpMax_L | nHM | nO | SdssC | nN
+2,k5,0.3,1.0,50,0.15368288061066845,SpMax_L | nHM | nO | SdssC | nN
+2,k5,0.3,10.0,50,0.003792928433373123,SpMax_L | nHM | SpPosA_B(p) | SdO | nN
+2,k10,0.3,0.1,50,0.19732624260857856,SpMax_L | nCb- | C% | nCp | SdssC | SpPosA_B(p) | TI2_L | Psi_i_A | nN | nX
+2,k10,0.3,1.0,50,0.08144801574915153,SpMax_L | J_Dz(e) | nHM | nCb- | nO | SdssC | nArNO2 | TI2_L | Psi_i_A | nN
+2,k10,0.3,10.0,50,0.007158905990885051,SpMax_L | J_Dz(e) | nHM | nO | SpPosA_B(p) | SpMax_A | SdO | C-026 | F02[C-N] | nN
+2,k3,1.0,0.1,50,0.49522319078712673,SpMax_L | nO | nN
+2,k3,1.0,1.0,50,0.285769917841716,SpMax_L | nO | F02[C-N]
+2,k3,1.0,10.0,35,1.7692705091768644e-16,SpMax_L | SpPosA_B(p) | nN
+2,k5,1.0,0.1,50,0.41869074385847777,SpMax_L | SdssC | Psi_i_A | nN | nX
+2,k5,1.0,1.0,50,0.21724741855768884,SpMax_L | nO | SdssC | nN | nX
+2,k5,1.0,10.0,50,0.016073974898471576,SpMax_L | nHM | SpPosA_B(p) | SdO | F02[C-N]
+2,k10,1.0,0.1,50,0.30519461215985233,SpMax_L | J_Dz(e) | nCp | SdssC | nArNO2 | SpPosA_B(p) | TI2_L | Psi_i_A | nN | nX
+2,k10,1.0,1.0,50,0.12407870229065188,SpMax_L | J_Dz(e) | nHM | nCb- | nCp | nO | SdssC | HyWi_B(m) | LOC | nN
+2,k10,1.0,10.0,50,0.01805080252296907,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SpPosA_B(p) | SpMax_A | C-026 | F02[C-N] | nN
+2,k3,3.0,0.1,50,0.5901818509379572,SpMax_L | nO | F02[C-N]
+2,k3,3.0,1.0,50,0.3535263011343981,SpMax_L | SpPosA_B(p) | nN
+2,k3,3.0,10.0,50,0.010519415315378512,SpMax_L | nO | SpMax_B(m)
+2,k5,3.0,0.1,50,0.5241858655682361,SpMax_L | SdssC | Psi_i_A | nN | nX
+2,k5,3.0,1.0,50,0.27982110408962135,SpMax_L | SdssC | SpPosA_B(p) | nN | nX
+2,k5,3.0,10.0,50,0.031722500370322516,SpMax_L | SpPosA_B(p) | SdO | F02[C-N] | SpMax_B(m)
+2,k10,3.0,0.1,50,0.3804693903398824,SpMax_L | J_Dz(e) | SdssC | HyWi_B(m) | LOC | SpPosA_B(p) | SpMax_A | Psi_i_A | nN | nX
+2,k10,3.0,1.0,50,0.17183784043926212,SpMax_L | J_Dz(e) | nCp | nO | SdssC | HyWi_B(m) | SpPosA_B(p) | C-026 | nN | nX
+2,k10,3.0,10.0,50,0.025102645917926398,SpMax_L | J_Dz(e) | nHM | NssssC | SpPosA_B(p) | SdO | C-026 | F02[C-N] | SpMax_B(m) | nN
+3,k3,0.3,0.1,50,0.39193645836684876,SpMax_L | SpPosA_B(p) | nN
+3,k3,0.3,1.0,50,0.2379905833250512,SpMax_L | SpPosA_B(p) | nN
+3,k3,0.3,10.0,15,2.9295497466579032e-5,SpMax_L | SpPosA_B(p) | nN
+3,k5,0.3,0.1,50,0.3047701712025361,SpMax_L | SdssC | Psi_i_A | nN | nX
+3,k5,0.3,1.0,50,0.17304807132706088,SpMax_L | SdssC | SpPosA_B(p) | nN | nX
+3,k5,0.3,10.0,50,0.00036015811573100655,SpMax_L | nHM | nO | SpMax_A | nN
+3,k10,0.3,0.1,50,0.1970004190416961,SpMax_L | nCp | SdssC | HyWi_B(m) | LOC | Mi | SpPosA_B(p) | Psi_i_A | nN | nX
+3,k10,0.3,1.0,50,0.08640889498800147,SpMax_L | J_Dz(e) | nHM | nCb- | nCp | nO | SdssC | HyWi_B(m) | LOC | nN
+3,k10,0.3,10.0,50,0.008817298798574793,SpMax_L | nHM | nCp | nO | SdssC | SpPosA_B(p) | SpMax_A | F02[C-N] | nN | SM6_B(m)
+3,k3,1.0,0.1,50,0.4773432178660663,SpMax_L | SpPosA_B(p) | nN
+3,k3,1.0,1.0,50,0.29264102717816365,SpMax_L | SpPosA_B(p) | nN
+3,k3,1.0,10.0,33,1.7680924125857107e-16,SpMax_L | SpPosA_B(p) | nN
+3,k5,1.0,0.1,50,0.3886231497666768,SpMax_L | SdssC | Psi_i_A | nN | nX
+3,k5,1.0,1.0,50,0.21516621476604716,SpMax_L | SdssC | Psi_i_A | nN | nX
+3,k5,1.0,10.0,50,0.012350143447491468,SpMax_L | SpPosA_B(p) | SdO | nN | SM6_B(m)
+3,k10,1.0,0.1,50,0.28980963010956573,NssssC | nCb- | C% | nCp | SdssC | HyWi_B(m) | TI2_L | Psi_i_A | nN | nX
+3,k10,1.0,1.0,50,0.12154435285595959,SpMax_L | J_Dz(e) | nCp | SdssC | HyWi_B(m) | LOC | SpPosA_B(p) | Psi_i_A | nN | nX
+3,k10,1.0,10.0,50,0.017879343760987317,SpMax_L | nHM | NssssC | nCp | nO | SdssC | SpPosA_B(p) | SpMax_A | C-026 | nN
+3,k3,3.0,0.1,50,0.5656434133486987,SpMax_L | SpPosA_B(p) | nN
+3,k3,3.0,1.0,50,0.3385030000320832,SpMax_L | SpPosA_B(p) | nN
+3,k3,3.0,10.0,50,0.009181783132424208,SpMax_L | SpPosA_B(p) | nN
+3,k5,3.0,0.1,50,0.4846908934447069,C% | SdssC | SpPosA_B(p) | SpMax_A | nN
+3,k5,3.0,1.0,50,0.25468664930081913,SpMax_L | SdssC | Psi_i_A | nN | nX
+3,k5,3.0,10.0,50,0.029986401343255056,SpMax_L | SpPosA_B(p) | SdO | SpMax_B(m) | nN
+3,k10,3.0,0.1,50,0.34044650349358063,SpMax_L | J_Dz(e) | SdssC | HyWi_B(m) | LOC | SpPosA_B(p) | SpMax_A | Psi_i_A | nN | nX
+3,k10,3.0,1.0,50,0.1533514803482554,SpMax_L | J_Dz(e) | nCp | SdssC | HyWi_B(m) | LOC | SpPosA_B(p) | Psi_i_A | nN | nX
+3,k10,3.0,10.0,50,0.03279769335972473,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SdssC | SpPosA_B(p) | SpMax_A | C-026 | nN
+4,k3,0.3,0.1,50,0.40257542278617964,SpMax_L | nO | F02[C-N]
+4,k3,0.3,1.0,50,0.2107135669078348,SpMax_L | nO | C-026
+4,k3,0.3,10.0,20,0.0,SpMax_L | SpPosA_B(p) | nN
+4,k5,0.3,0.1,50,0.31516774643551015,SpMax_L | J_Dz(e) | nHM | nO | nN
+4,k5,0.3,1.0,50,0.15531206786254662,SpMax_L | nHM | nO | C-026 | nN
+4,k5,0.3,10.0,44,2.124207883544559e-14,SpMax_L | nHM | nO | SpMax_A | nN
+4,k10,0.3,0.1,50,0.2032076356314512,SpMax_L | J_Dz(e) | nHM | NssssC | nCb- | nO | nCrt | C-026 | nHDon | nN
+4,k10,0.3,1.0,50,0.08358621923543393,SpMax_L | J_Dz(e) | nHM | NssssC | nCb- | nO | nCrt | C-026 | Psi_i_A | nN
+4,k10,0.3,10.0,50,0.006629458641549465,SpMax_L | nHM | NssssC | nO | SpMax_A | SdO | C-026 | F02[C-N] | nN | SM6_B(m)
+4,k3,1.0,0.1,50,0.5005210164696149,SpMax_L | nO | F02[C-N]
+4,k3,1.0,1.0,50,0.30321501876449286,SpMax_L | nO | C-026
+4,k3,1.0,10.0,43,0.0,SpMax_L | SpPosA_B(p) | nN
+4,k5,1.0,0.1,50,0.43932758890197604,SpMax_L | C% | nO | HyWi_B(m) | Me
+4,k5,1.0,1.0,50,0.2137322030078638,SpMax_L | nHM | nO | C-026 | nN
+4,k5,1.0,10.0,50,0.006195826540055946,SpMax_L | nHM | nO | C-026 | nN
+4,k10,1.0,0.1,50,0.3033300973349618,J_Dz(e) | nHM | NssssC | nCb- | nO | SdssC | HyWi_B(m) | LOC | nCrt | nN
+4,k10,1.0,1.0,50,0.11927905895134519,SpMax_L | J_Dz(e) | nHM | NssssC | nCb- | nO | HyWi_B(m) | C-026 | nHDon | nN
+4,k10,1.0,10.0,50,0.013427409725942686,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SpPosA_B(p) | SpMax_A | C-026 | F02[C-N] | nN
+4,k3,3.0,0.1,50,0.5832531733057558,SpMax_L | nO | SpMax_B(m)
+4,k3,3.0,1.0,50,0.35989708206357834,SpMax_L | nO | SM6_B(m)
+4,k3,3.0,10.0,50,0.011160534559953056,SpMax_L | nO | SpMax_B(m)
+4,k5,3.0,0.1,50,0.5087334071543266,SpMax_L | C% | nO | HyWi_B(m) | LOC
+4,k5,3.0,1.0,50,0.2709845569854695,SpMax_L | J_Dz(e) | nHM | nO | nN
+4,k5,3.0,10.0,50,0.03666567057626696,SpMax_L | nHM | nO | C-026 | nN
+4,k10,3.0,0.1,50,0.354921502197115,SpMax_L | J_Dz(e) | nCp | nO | SdssC | HyWi_B(m) | LOC | SpPosA_B(p) | nN | nX
+4,k10,3.0,1.0,50,0.1605696543633117,SpMax_L | J_Dz(e) | nHM | NssssC | nO | HyWi_B(m) | SpPosA_B(p) | C-026 | nHDon | nN
+4,k10,3.0,10.0,50,0.028893510443500726,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SpPosA_B(p) | SpMax_A | C-026 | F02[C-N] | nN
+5,k3,0.3,0.1,50,0.3922095259793635,SpMax_L | SpPosA_B(p) | nN
+5,k3,0.3,1.0,50,0.226250710161887,SpMax_L | SpPosA_B(p) | nN
+5,k3,0.3,10.0,18,2.655739117208265e-15,SpMax_L | SpPosA_B(p) | nN
+5,k5,0.3,0.1,50,0.3023113683418726,SpMax_L | nHM | nO | SdssC | nN
+5,k5,0.3,1.0,50,0.15477010651250245,SpMax_L | nHM | nO | SdssC | nN
+5,k5,0.3,10.0,47,-1.8882804386669384e-16,SpMax_L | nHM | nO | SpPosA_B(p) | nN
+5,k10,0.3,0.1,50,0.20514634874898446,SpMax_L | nCb- | C% | nCp | nO | SdssC | HyWi_B(m) | nArNO2 | SpPosA_B(p) | nN
+5,k10,0.3,1.0,50,0.08564785399049302,SpMax_L | J_Dz(e) | nHM | NssssC | nCb- | nO | SdssC | HyWi_B(m) | nArNO2 | nN
+5,k10,0.3,10.0,50,0.004102250062325307,SpMax_L | nHM | NssssC | nO | SdssC | SpPosA_B(p) | C-026 | F02[C-N] | nN | SM6_B(m)
+5,k3,1.0,0.1,50,0.48576332725999916,SpMax_L | SpPosA_B(p) | nN
+5,k3,1.0,1.0,50,0.29043580263005486,SpMax_L | SpPosA_B(p) | nN
+5,k3,1.0,10.0,36,0.0,SpMax_L | SpPosA_B(p) | nN
+5,k5,1.0,0.1,50,0.41463544810224046,SpMax_L | SdssC | SpPosA_B(p) | nN | nX
+5,k5,1.0,1.0,50,0.21222599353629318,SpMax_L | nHM | nO | SdssC | nN
+5,k5,1.0,10.0,50,0.006692975461027191,SpMax_L | nHM | SpPosA_B(p) | SdO | nN
+5,k10,1.0,0.1,50,0.2940092529769956,J_Dz(e) | NssssC | nCb- | C% | nO | SdssC | HyWi_B(m) | LOC | SpPosA_B(p) | nN
+5,k10,1.0,1.0,50,0.12213120536788269,SpMax_L | J_Dz(e) | nHM | nCp | nO | HyWi_B(m) | SpPosA_B(p) | C-026 | nHDon | nN
+5,k10,1.0,10.0,50,0.01281417300056528,SpMax_L | nHM | NssssC | nO | SdssC | SpPosA_B(p) | C-026 | F02[C-N] | nN | SM6_B(m)
+5,k3,3.0,0.1,50,0.5755166808108647,SpMax_L | SpPosA_B(p) | nN
+5,k3,3.0,1.0,50,0.33869191471611165,SpMax_L | SpPosA_B(p) | nN
+5,k3,3.0,10.0,50,0.009612995906641282,SpMax_L | nO | SpMax_B(m)
+5,k5,3.0,0.1,50,0.4985404896920942,SpMax_L | SdssC | SpPosA_B(p) | nN | nX
+5,k5,3.0,1.0,50,0.26098639572202587,SpMax_L | SdssC | SpPosA_B(p) | nN | nX
+5,k5,3.0,10.0,50,0.026514688612582642,SpMax_L | SpPosA_B(p) | SdO | SpMax_B(m) | nN
+5,k10,3.0,0.1,50,0.35613100131048303,SpMax_L | C% | nO | SdssC | HyWi_B(m) | LOC | SpPosA_B(p) | nHDon | SpMax_B(m) | nN
+5,k10,3.0,1.0,50,0.15222651309807445,J_Dz(e) | NssssC | C% | nO | HyWi_B(m) | SpPosA_B(p) | C-026 | nHDon | SpMax_B(m) | nN
+5,k10,3.0,10.0,50,0.02456154305912331,SpMax_L | J_Dz(e) | nHM | NssssC | nO | SpPosA_B(p) | C-026 | F02[C-N] | SpMax_B(m) | nN
